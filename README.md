@@ -6,10 +6,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=premology&fontSize=72&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=build%20%E2%80%A2%20edit%20%E2%80%A2%20annotate%20%E2%80%A2%20repeat&descAlignY=58&descSize=18" width="100%"/>
+<img src="assets/banner.png" width="100%" alt="premology — build, edit, annotate, repeat"/>
 
 <a href="https://github.com/premology">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=AI+Data+Annotator+%26+Transcriber;Photo+%2F+Video+Editor+%26+Visual+Creator;500%2B+audio+annotated+%7C+97%25+accuracy+(ID);Building+things+from+Bogor%2C+Indonesia+%F0%9F%87%AE%F0%9F%87%A9" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=AI+Data+Annotator+%26+Transcriber;Photo+%2F+Video+Editor+%26+Visual+Creator;500%2B+audio+annotated+%7C+97%25+accuracy+(ID);Building+things+from+Bogor%2C+Indonesia+%F0%9F%87%AE%F0%9F%87%A9" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -64,8 +64,8 @@ const premology = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=premology&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=premology&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=premology&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=premology&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/>
 
@@ -73,7 +73,7 @@ const premology = {
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=premology&theme=tokyonight&no-frame=true&column=7" alt="Trophies" />
+<img src="https://github-trophies.vercel.app/?username=premology&theme=tokyonight&column=7" alt="Trophies" />
 
 </div>
 
@@ -84,9 +84,9 @@ const premology = {
 | Project | What it is |
 |---|---|
 | 🌐 [**Portfolio Website**](https://premology.github.io/Portofolio-Elga_Bifardika_Elfanda/) | My bilingual (ID/EN) personal portfolio — live on GitHub Pages |
-| 🎨 [**nft-collection-generator**](https://github.com/premology/nft-collection-generator) | Generate full NFT collections — images + metadata |
-| 🖼️ [**generative-art-nft**](https://github.com/premology/generative-art-nft) | Generative art library for NFT avatar & collectible projects |
-| ⚙️ [**hashlips_art_engine**](https://github.com/premology/hashlips_art_engine) | Layer-based generative art engine |
+| 📂 [**Portofolio-Elga_Bifardika_Elfanda**](https://github.com/premology/Portofolio-Elga_Bifardika_Elfanda) | Source code of the portfolio site above — HTML, CSS & JavaScript |
+
+<sub>More projects coming soon — currently focused on AI data work & visual editing 🎬</sub>
 
 ---
 
@@ -123,8 +123,6 @@ const premology = {
 </div>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
 <sub>⭐ From <a href="https://github.com/premology">premology</a> — thanks for stopping by!</sub>
 
