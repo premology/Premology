@@ -84,7 +84,7 @@ const premology = {
 | Project | What it is |
 |---|---|
 | 🌐 [**Portfolio Website**](https://premology.github.io/Portofolio-Elga_Bifardika_Elfanda/) | My bilingual (ID/EN) personal portfolio — live on GitHub Pages |
-| 📂 [**Portofolio-Elga_Bifardika_Elfanda**](https://github.com/premology/Portofolio-Elga_Bifardika_Elfanda) | Source code of the portfolio site above — HTML, CSS & JavaScript |
+| 📂 [**Portfolio — Source Code**](https://github.com/premology/Portofolio-Elga_Bifardika_Elfanda) | Source code of the portfolio site above — HTML, CSS & JavaScript |
 
 <sub>More projects coming soon — currently focused on AI data work & visual editing 🎬</sub>
 
