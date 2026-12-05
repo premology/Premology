@@ -64,7 +64,7 @@ const premology = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=premology&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=premology&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&v=2" alt="GitHub Stats" />
 <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=premology&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/>
