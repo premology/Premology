@@ -84,9 +84,15 @@ const premology = {
 | Project | What it is |
 |---|---|
 | 🌐 [**Portfolio Website**](https://premology.github.io/Portofolio-Elga_Bifardika_Elfanda/) | My bilingual (ID/EN) personal portfolio — live on GitHub Pages |
-| 📂 [**Portfolio — Source Code**](https://github.com/premology/Portofolio-Elga_Bifardika_Elfanda) | Source code of the portfolio site above — HTML, CSS & JavaScript |
+| ⚡ [**auto-qr-generator**](https://github.com/premology/auto-qr-generator) | Free QR maker — type and the QR updates live · [Live demo](https://premology.github.io/auto-qr-generator/) |
+| 🎨 [**portfolio-template**](https://github.com/premology/portfolio-template) | Free dark portfolio template — fork it, rename it, ship it · [Live demo](https://premology.github.io/portfolio-template/) |
+| 🎬 [**srt-toolkit**](https://github.com/premology/srt-toolkit) | Dependency-free CLI tools for .srt subtitles — shift, convert, clean, CPS stats |
+| 🔐 [**password-generator**](https://github.com/premology/password-generator) | Strong random passwords in the browser, with entropy meter · [Live demo](https://premology.github.io/password-generator/) |
+| 🧩 [**json-tools**](https://github.com/premology/json-tools) | Format, validate & minify JSON in the browser · [Live demo](https://premology.github.io/json-tools/) |
+| 🖼️ [**image-resizer-web**](https://github.com/premology/image-resizer-web) | Resize & compress images locally, no uploads · [Live demo](https://premology.github.io/image-resizer-web/) |
+| 🗂️ [**bulk-file-renamer**](https://github.com/premology/bulk-file-renamer) | Rename hundreds of files safely from the command line — dry-run by default |
 
-<sub>More projects coming soon — currently focused on AI data work & visual editing 🎬</sub>
+<sub>All tools are free & open source (MIT) — fork them, star them, make them yours ⭐</sub>
 
 ---
 
